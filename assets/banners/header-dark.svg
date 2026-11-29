@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Hamza Hajjaji — Full-Stack &amp; AI Developer</title>
+  <desc id="desc">A warm, dark technical banner with subtle nodes and an animated sequence of development themes.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#221B17"/><stop offset="1" stop-color="#352119"/></linearGradient>
+    <linearGradient id="warm"><stop stop-color="#F3A36F"/><stop offset="1" stop-color="#E27133"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#F3A36F" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/><rect width="1200" height="330" rx="24" fill="url(#grid)"/>
+  <circle cx="1030" cy="-30" r="240" fill="#E27133" opacity=".10"/><circle cx="1080" cy="300" r="170" fill="#B55529" opacity=".16"/>
+  <g fill="none" stroke="#F3A36F" stroke-opacity=".25" stroke-width="1.5"><path d="M850 70h80l28 28h82"/><path d="M898 180h78l35-35h97"/><path d="M930 250h90l28-28h75"/><circle cx="850" cy="70" r="4" fill="#E27133"/><circle cx="1040" cy="98" r="4" fill="#F3A36F"/><circle cx="898" cy="180" r="4" fill="#E27133"/><circle cx="1108" cy="145" r="4" fill="#F3A36F"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#F3A36F" opacity=".5"><text x="965" y="83">&lt;build /&gt;</text><text x="1008" y="171">{ AI }</text><text x="1035" y="244">01 · 02 · 03</text></g>
+  <text x="76" y="92" fill="#F3A36F" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="3">FULL-STACK · ARTIFICIAL INTELLIGENCE</text>
+  <text x="72" y="166" fill="#FFF4EA" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Hamza Hajjaji</text>
+  <text x="76" y="207" fill="#F3A36F" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600">Full-Stack &amp; AI Developer</text>
+  <g fill="#D2B7A5" font-family="Arial, Helvetica, sans-serif" font-size="18">
+    <text x="76" y="260" opacity="1">Building useful applications, from data to interface.<animate attributeName="opacity" values="1;0;0;0;0;1" keyTimes="0;.15;.2;.8;.95;1" dur="20s" repeatCount="indefinite"/></text>
+    <text x="76" y="260" opacity="0">Full-Stack development · AI · Machine Learning<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;.15;.2;.8;1" dur="20s" begin="4s" repeatCount="indefinite"/></text>
+    <text x="76" y="260" opacity="0">From data workflows to intelligent applications<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;.15;.2;.8;1" dur="20s" begin="8s" repeatCount="indefinite"/></text>
+    <text x="76" y="260" opacity="0">Turning ideas into reliable digital experiences<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;.15;.2;.8;1" dur="20s" begin="12s" repeatCount="indefinite"/></text>
+    <text x="76" y="260" opacity="0">PHP · Symfony · React · Python<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;.15;.2;.8;1" dur="20s" begin="16s" repeatCount="indefinite"/></text>
+  </g>
+  <rect x="76" y="291" width="34" height="3" rx="2" fill="url(#warm)"/><circle cx="116" cy="292.5" r="2" fill="#F3A36F"/>
+</svg>
