@@ -202,8 +202,8 @@ Stats and the weekly activity chart are generated from public GitHub profile dat
 ## Currently active on GitHub
 
 <!-- RECENT_REPOSITORIES:START -->
-- [brief-10](https://github.com/hajjajihamza/brief-10) — Python · updated Dec 2026
 - [brief-9](https://github.com/hajjajihamza/brief-9) — Jupyter Notebook · updated Dec 2026
+- [brief-10](https://github.com/hajjajihamza/brief-10) — Python · updated Dec 2026
 - [brief-8](https://github.com/hajjajihamza/brief-8) — Jupyter Notebook · updated Dec 2026
 - [brief-7](https://github.com/hajjajihamza/brief-7) — Jupyter Notebook · updated Nov 2026
 - [soutenance-croisee-brief-1](https://github.com/hajjajihamza/soutenance-croisee-brief-1) — Jupyter Notebook · updated Nov 2026
